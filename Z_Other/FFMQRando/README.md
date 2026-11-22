@@ -2,7 +2,7 @@
 
 Various odds and ends for use with the wildham0's *[FFMQ Randomizer](https://github.com/wildham0/FFMQRando)*.
 
-*(Last updated 11/03/2026)*
+*(Last updated 11/22/2026)*
 
 ## Player Skins (`customsprites`)
 - Find the **Custom Player Sprite** menu under **Preferences**
@@ -34,3 +34,11 @@ Various odds and ends for use with the wildham0's *[FFMQ Randomizer](https://git
 
 ### Bass (*Mega Man 7*)
 <img src="images/bassmqnes.png" alt="Mystic Quest + NES" title="Mystic Quest + NES"> <img src="images/bassmqsns.png" alt="Mystic Quest" title="Mystic Quest">
+
+### Kaeli* (*Final Fantasy Mystic Quest*)
+<img src="images/kaeli.png">
+
+### Phoebe* (*Final Fantasy Mystic Quest*)
+<img src="images/phoebe.png">
+
+<small>* Some sprites taken from the FFMQRando loading screen.</small>
