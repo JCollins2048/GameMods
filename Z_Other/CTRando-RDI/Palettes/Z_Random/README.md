@@ -14,7 +14,7 @@ Random palettes for random people, randomly.
 `#000030#000040#000068#000060#000068#000048#000048#000048#000030#000020#000018#000018`
 
 ### Robo
-#### Holy Relic Robo
+#### Rusty Relic Robo
 ![](Images/CTRDIPal-Relic_Robo.png)
 
 `#312010#7B614A#B57121#524929#525142#6BA57B#313021#526139#734929#424921#293021#524942`

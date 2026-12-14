@@ -2,7 +2,7 @@
 
 The archive of palettes itself.
 
-*(Last updated on 11/07/2026)*
+*(Last updated on 12/14/2026)*
 
 ## Themed
 - `PalSwap1` - "Palette Shuffle"<br>
@@ -21,5 +21,7 @@ Everyone is just their primary color.
 Feel the power of the Turtle Hermit.
 - `CTRDIPal-Shadow_Marle` - "Shadow Form Marle"<br>
 This princess really *is* vanished!
+- `CTRDIPal-Relic_Robo` - "Rusty Relic Robo"<br>
+*You* should look as good after 400 years!
 - `CTRDIPal-ArtStyle_Magus` - "Art-Style Magus"<br>
 A palette which better reflects his official art.
